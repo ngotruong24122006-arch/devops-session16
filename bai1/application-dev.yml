@@ -1,0 +1,12 @@
+spring:
+  config:
+    activate:
+      on-profile: dev
+
+  application:
+    name: log-level-demo
+
+logging:
+  level:
+    root: DEBUG
+    com.example: TRACE

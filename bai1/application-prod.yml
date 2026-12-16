@@ -1,0 +1,12 @@
+spring:
+  config:
+    activate:
+      on-profile: prod
+
+  application:
+    name: log-level-demo
+
+logging:
+  level:
+    root: INFO
+    com.example: INFO
